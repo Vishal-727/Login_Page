@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaTech | AI Solutions for the Future</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f9fafc;
+      color: #222;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav h1 {
+      color: #0078ff;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #0078ff;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #0078ff, #00c6ff);
+      color: white;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      max-width: 600px;
+    }
+
+    .hero button {
+      background: white;
+      color: #0078ff;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .hero button:hover {
+      background: #e3f2ff;
+    }
+
+    /* Features */
+    .features {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    .feature-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .feature {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .feature:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature h3 {
+      color: #0078ff;
+      margin-bottom: 10px;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: #eef5ff;
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .testimonial-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .testimonial {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      max-width: 300px;
+    }
+
+    .testimonial p {
+      font-style: italic;
+      margin-bottom: 15px;
+    }
+
+    .testimonial h4 {
+      color: #0078ff;
+    }
+
+    /* Contact */
+    .contact {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .contact form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact input, .contact textarea {
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      background: #0078ff;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #005fd1;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 30px 10%;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h1>NovaTech</h1>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="hero">
+    <h1>Innovate with the Power of AI</h1>
+    <p>NovaTech helps businesses automate, analyze, and accelerate growth with cutting-edge AI solutions.</p>
+    <button>Get Started</button>
+  </section>
+
+  <section class="features" id="features">
+    <h2>Why Choose NovaTech?</h2>
+    <div class="feature-box">
+      <div class="feature">
+        <h3>Automation</h3>
+        <p>Streamline repetitive tasks with our intelligent AI automation tools.</p>
+      </div>
+      <div class="feature">
+        <h3>Data Insights</h3>
+        <p>Turn complex data into clear, actionable insights using smart analytics.</p>
+      </div>
+      <div class="feature">
+        <h3>Scalability</h3>
+        <p>Our systems grow with your business, ensuring long-term success.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-box">
+      <div class="testimonial">
+        <p>"NovaTech transformed our workflow and boosted productivity by 40%!"</p>
+        <h4>- Sarah, CEO of DataFlow</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Their AI insights helped us understand our customers better than ever."</p>
+        <h4>- Amit, Marketing Head at BrightCorp</h4>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  <script src="script.js"></script>
+  document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href')).scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
+const form = document.querySelector('form');
+form.addEventListener('submit', e=> {
+    alert('Thank you for contacting NovaTech! We will get back to you soon.');
+    form.reset();
+}
+<form id="userForm">
+    <label for="name">Enter your name: </label>
+    <input type="text" id="name" name="name">
+    <button type="submit">Submit</button>
+</form>
+
+<p id="greeting"></p>
+
+<script>
+    const form = document.getElementById('userForm');
+    const nameInput = document.getElementById('name');
+    const greeting = document.getElementById('greeting');
+
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevent form from reloading the page
+        const name = nameInput.value;
+        greeting.textContent = `Hello, ${name}!`;
+    });
+</script>
+);
+  <footer>
+    <p>© 2025 NovaTech. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
+</body>
+</html>
